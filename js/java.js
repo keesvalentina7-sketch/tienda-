@@ -152,7 +152,7 @@ function enviarWhatsApp(){
     "GRACIAS POR SU COMPRA!";
 
     let telefono =
-    "2946525454";
+    "542946525454";
 
     let url =
     "https://wa.me/" +
